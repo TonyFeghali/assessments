@@ -1,0 +1,85 @@
+{
+  "id": "ai-edition",
+  "version": "1.0.0",
+  "title": "Courage to Fall Assessment: AI Edition",
+  "hook": "Which AI faller are you?",
+  "intro": "12 statements, about 3 minutes. A reflection tool, not a test: it shows where you stand with AI today, not who you are.",
+  "privacy": "Your result stays on your phone. We save your answers anonymously, with no name or email, to improve this tool. The room only ever sees a total.",
+  "events": { "room": "fmq-2027-01-07", "pilot": "pilot-dec26" },
+  "scale": ["Strongly disagree", "Disagree", "Neither", "Agree", "Strongly agree"],
+  "dials": {
+    "drive": { "label": "Drive" },
+    "fear": { "label": "Fear" }
+  },
+  "items": [
+    { "id": "d1", "dial": "drive", "text": "I try new AI tools before most people around me do." },
+    { "id": "f1", "dial": "fear", "text": "I worry AI will make parts of my job unnecessary." },
+    { "id": "d2", "dial": "drive", "text": "AI gives me more room for the creative work I care about." },
+    { "id": "f2", "dial": "fear", "text": "Learning AI tools makes me feel behind." },
+    { "id": "d3", "dial": "drive", "text": "When a new AI tool launches, I want to open it that day." },
+    { "id": "f3", "dial": "fear", "text": "I'm uneasy putting my name on work AI helped make." },
+    { "id": "d4", "dial": "drive", "text": "I can picture exactly how AI makes my work better this year." },
+    { "id": "f4", "dial": "fear", "text": "I feel pressure to look like I have AI figured out." },
+    { "id": "d5", "dial": "drive", "text": "I'd rather experiment with AI on a live brief than wait for training." },
+    { "id": "f5", "dial": "fear", "text": "When AI gives me a wrong or weird result, I lose the nerve to keep going." },
+    { "id": "d6", "dial": "drive", "reverse": true, "text": "I use AI only when someone asks me to." },
+    { "id": "f6", "dial": "fear", "reverse": true, "text": "I feel calm about what AI means for my career." }
+  ],
+  "pilot": {
+    "note": "Research extra",
+    "items": [
+      { "id": "a1", "text": "I fear artificial intelligence." },
+      { "id": "a2", "text": "I trust artificial intelligence." },
+      { "id": "a3", "text": "Artificial intelligence will destroy humankind." },
+      { "id": "a4", "text": "Artificial intelligence will benefit humankind." },
+      { "id": "a5", "text": "Artificial intelligence will cause many job losses." }
+    ],
+    "codeHelp": "First 2 letters of your mother's first name + the day you were born. Same code both times.",
+    "ageBands": ["Under 22", "22-25", "26-30", "31-35", "36-38", "Over 38"],
+    "fitQuestion": "How well does this fit you?"
+  },
+  "result": {
+    "type": "quadrant",
+    "x": "drive",
+    "y": "fear",
+    "cut": 19,
+    "quadrants": { "high_low": "Daredevil", "high_high": "Critic", "low_high": "Anchor", "low_low": "Believer" },
+    "highlight": "high_high",
+    "highlightLabel": "Venture anyway"
+  },
+  "labels": {
+    "kicker": "Your stance today",
+    "strength": "Your strength",
+    "watch": "Watch out for",
+    "move": "Venture anyway",
+    "near": "Your dot sits close to {names}. Read that card too: you hold a bit of both.",
+    "tallyTitle": "Where this room stands today"
+  },
+  "cards": {
+    "Daredevil": {
+      "head": "Today you lean Daredevil: you go first.",
+      "strength": "You turn the unknown into play and pull others in.",
+      "watch": "Speed skips checks; AI errors ship with your name on them.",
+      "move": "Review one AI output line by line, then teach a colleague your best prompt."
+    },
+    "Critic": {
+      "head": "Today you lean Critic: you venture anyway.",
+      "strength": "You care about quality and keep moving while afraid.",
+      "watch": "Perfectionism; every weird output feels like your failure.",
+      "move": "Ship one AI-assisted draft at 80% and ask for feedback."
+    },
+    "Anchor": {
+      "head": "Today you lean Anchor: you wait for the signal.",
+      "strength": "You read the room and protect the team from bad bets.",
+      "watch": "Waiting for permission while others learn.",
+      "move": "Try one AI tool alone for 20 minutes on a task you know well."
+    },
+    "Believer": {
+      "head": "Today you lean Believer: you trust it will work out.",
+      "strength": "Calm; change does not rattle you.",
+      "watch": "Calm can become \"later\".",
+      "move": "Pick one recurring task and do it with AI on Monday."
+    }
+  },
+  "closing": "Courage to Fall Assessment: AI Edition. This is where you stand today, not who you are. Retake it in three months."
+}
