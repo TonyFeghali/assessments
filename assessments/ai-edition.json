@@ -8,8 +8,8 @@
   "events": { "room": "fmq-2027-01-07", "pilot": "pilot-dec26" },
   "scale": ["Strongly disagree", "Disagree", "Neither", "Agree", "Strongly agree"],
   "dials": {
-    "drive": { "label": "Drive" },
-    "fear": { "label": "Fear" }
+    "drive": { "label": "Appetite" },
+    "fear": { "label": "Unease" }
   },
   "items": [
     { "id": "d1", "dial": "drive", "text": "I try new AI tools before most people around me do." },
