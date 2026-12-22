@@ -16,7 +16,7 @@ footer{text-align:center;color:#D9E6FF;font-size:13px;margin-top:24px}
 </style></head><body><div class="w">
 <span class="k">New year’s goodies</span>
 <h1>Scroll smarter in 2027.</h1>
-<p class="l">Eight people I learn AI from. Tap to follow.</p>
+<p class="l">Nine people I learn AI from. Tap to follow.</p>
 <div id="lists"></div>
 <footer>Tony Feghali · Venture Anyway</footer>
 </div>
@@ -25,35 +25,9 @@ footer{text-align:center;color:#D9E6FF;font-size:13px;margin-top:24px}
 const PEOPLE=[
  {
   "name": "Brooke Wright",
-  "why": "AI for everyday work",
+  "why": "AI education, made simple",
   "links": {
-   "Instagram": "https://www.instagram.com/wright_mode/",
-   "TikTok": "https://www.tiktok.com/@wright_mode"
-  }
- },
- {
-  "name": "Allie K. Miller",
-  "why": "AI in business",
-  "links": {
-   "Instagram": "https://www.instagram.com/alliekmiller/",
-   "LinkedIn": "https://www.linkedin.com/in/alliekmiller/",
-   "TikTok": "https://www.tiktok.com/@alliekmiller"
-  }
- },
- {
-  "name": "Andrew Ng",
-  "why": "AI, from the source",
-  "links": {
-   "LinkedIn": "https://www.linkedin.com/in/andrewyng/"
-  }
- },
- {
-  "name": "Rowan Cheung",
-  "why": "Daily AI news",
-  "links": {
-   "Instagram": "https://www.instagram.com/rowancheung/",
-   "LinkedIn": "https://www.linkedin.com/in/rowancheung/",
-   "TikTok": "https://www.tiktok.com/@rowancheung"
+   "Instagram": "https://www.instagram.com/wright_mode/"
   }
  },
  {
@@ -66,21 +40,56 @@ const PEOPLE=[
   }
  },
  {
-  "name": "Harper Carroll",
-  "why": "AI explained simply",
+  "name": "Allie K. Miller",
+  "why": "AI in business",
   "links": {
-   "Instagram": "https://www.instagram.com/harpercarrollai/",
-   "TikTok": "https://www.tiktok.com/@harpercarrollai"
+   "Instagram": "https://www.instagram.com/alliekmiller/",
+   "LinkedIn": "https://www.linkedin.com/in/alliekmiller/",
+   "TikTok": "https://www.tiktok.com/@alliekmiller"
   }
  },
  {
-  "name": "Charlie Hills",
-  "why": "Using AI, for real",
+  "name": "Seb Intel",
+  "why": "The latest AI tools",
   "links": {
-   "LinkedIn": "https://www.linkedin.com/in/charlie-hills/"
+   "Instagram": "https://www.instagram.com/sebintel/"
   }
  },
- {"name":"Riley Brown","why":"Building apps with AI","links":{"Instagram":"https://www.instagram.com/realrileybrown/"}}
+ {
+  "name": "Leif Abel",
+  "why": "Content and automated systems",
+  "links": {
+   "Instagram": "https://www.instagram.com/leifabel11/"
+  }
+ },
+ {
+  "name": "Oli Woodman",
+  "why": "AI for small businesses",
+  "links": {
+   "Instagram": "https://www.instagram.com/buildwitholi/"
+  }
+ },
+ {
+  "name": "Daniel Vivier",
+  "why": "Using AI, for real, in business",
+  "links": {
+   "Instagram": "https://www.instagram.com/_danielvivier_/"
+  }
+ },
+ {
+  "name": "Opus Jake",
+  "why": "AI skills and agents",
+  "links": {
+   "Instagram": "https://www.instagram.com/opusjake/"
+  }
+ },
+ {
+  "name": "Caleb Kruse",
+  "why": "Inside Midjourney",
+  "links": {
+   "LinkedIn": "https://www.linkedin.com/search/results/people/?keywords=Caleb%20Kruse%20Midjourney"
+  }
+ }
 ];
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 document.getElementById('lists').innerHTML=PEOPLE.map(p=>'<section><h2>'+esc(p.name)+'</h2><p class="why">'+esc(p.why)+'</p>'+Object.entries(p.links).map(([c,u])=>'<a class="f" href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(c)+'<span>Follow</span></a>').join('')+'</section>').join('');
