@@ -11,84 +11,76 @@ section{background:#fff;color:#0A2A5E;border-radius:18px;padding:18px 18px 8px;m
 h2{margin:0 0 6px;font-size:20px;color:#0A66FF}
 a.f{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-top:1px solid #E6EDFB;color:#0A2A5E;text-decoration:none;font-weight:600}
 a.f span{background:#FFD21F;color:#0A2A5E;border-radius:99px;padding:5px 14px;font-size:14px}
+p.why{margin:0 0 4px;color:#4A5F86;font-size:14px}
 footer{text-align:center;color:#D9E6FF;font-size:13px;margin-top:24px}
 </style></head><body><div class="w">
 <span class="k">Fill your feed</span>
 <h1>Make your scroll teach you.</h1>
-<p class="l">The people I learn AI from. Tap to follow.</p>
+<p class="l">Seven people I learn AI from. Tap to follow.</p>
 <div id="lists"></div>
 <footer>Tony Feghali · Venture Anyway</footer>
 </div>
 <script>
-// Edit this list only. url = profile link.
-const FEED={
- "Instagram": [
-  {
-   "name": "@sabrina_ramonov",
-   "url": "https://www.instagram.com/sabrina_ramonov/"
-  },
-  {
-   "name": "@harpercarrollai",
-   "url": "https://www.instagram.com/harpercarrollai/"
-  },
-  {
-   "name": "@ai.with.andrew",
-   "url": "https://www.instagram.com/ai.with.andrew/"
-  },
-  {
-   "name": "@realrileybrown",
-   "url": "https://www.instagram.com/realrileybrown/"
-  },
-  {
-   "name": "@yury.ai",
-   "url": "https://www.instagram.com/yury.ai/"
+// Edit this list only. One entry per person; links = channel: profile URL.
+const PEOPLE=[
+ {
+  "name": "Brooke Wright",
+  "why": "AI for everyday work",
+  "links": {
+   "Instagram": "https://www.instagram.com/wright_mode/",
+   "TikTok": "https://www.tiktok.com/@wright_mode"
   }
- ],
- "LinkedIn": [
-  {
-   "name": "Andrew Ng",
-   "url": "https://www.linkedin.com/in/andrewyng/"
-  },
-  {
-   "name": "Allie K. Miller",
-   "url": "https://www.linkedin.com/in/alliekmiller/"
-  },
-  {
-   "name": "Rowan Cheung",
-   "url": "https://www.linkedin.com/in/rowancheung/"
-  },
-  {
-   "name": "Charlie Hills",
-   "url": "https://www.linkedin.com/in/charlie-hills/"
-  },
-  {
-   "name": "Sol Rashidi",
-   "url": "https://www.linkedin.com/in/sol-rashidi-mba-a672291/"
+ },
+ {
+  "name": "Allie K. Miller",
+  "why": "AI in business",
+  "links": {
+   "Instagram": "https://www.instagram.com/alliekmiller/",
+   "LinkedIn": "https://www.linkedin.com/in/alliekmiller/",
+   "TikTok": "https://www.tiktok.com/@alliekmiller"
   }
- ],
- "TikTok": [
-  {
-   "name": "Allie K. Miller",
-   "url": "https://www.tiktok.com/@alliekmiller"
-  },
-  {
-   "name": "Rowan Cheung",
-   "url": "https://www.tiktok.com/search/user?q=Rowan%20Cheung"
-  },
-  {
-   "name": "Sabrina Ramonov",
-   "url": "https://www.tiktok.com/search/user?q=Sabrina%20Ramonov"
-  },
-  {
-   "name": "Riley Brown",
-   "url": "https://www.tiktok.com/search/user?q=Riley%20Brown"
-  },
-  {
-   "name": "Harper Carroll",
-   "url": "https://www.tiktok.com/search/user?q=Harper%20Carroll"
+ },
+ {
+  "name": "Andrew Ng",
+  "why": "AI, from the source",
+  "links": {
+   "LinkedIn": "https://www.linkedin.com/in/andrewyng/"
   }
- ]
-};
+ },
+ {
+  "name": "Rowan Cheung",
+  "why": "Daily AI news",
+  "links": {
+   "Instagram": "https://www.instagram.com/rowancheung/",
+   "LinkedIn": "https://www.linkedin.com/in/rowancheung/",
+   "TikTok": "https://www.tiktok.com/@rowancheung"
+  }
+ },
+ {
+  "name": "Sabrina Ramonov",
+  "why": "AI for creators",
+  "links": {
+   "Instagram": "https://www.instagram.com/sabrina_ramonov/",
+   "LinkedIn": "https://www.linkedin.com/in/thinksabrina/",
+   "TikTok": "https://www.tiktok.com/@sabrina_ramonov"
+  }
+ },
+ {
+  "name": "Harper Carroll",
+  "why": "AI explained simply",
+  "links": {
+   "Instagram": "https://www.instagram.com/harpercarrollai/",
+   "TikTok": "https://www.tiktok.com/@harpercarrollai"
+  }
+ },
+ {
+  "name": "Charlie Hills",
+  "why": "Using AI, for real",
+  "links": {
+   "LinkedIn": "https://www.linkedin.com/in/charlie-hills/"
+  }
+ }
+];
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-document.getElementById('lists').innerHTML=Object.entries(FEED).map(([p,l])=>'<section><h2>'+p+'</h2>'+l.map(x=>'<a class="f" href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.name)+'<span>Follow</span></a>').join('')+'</section>').join('');
+document.getElementById('lists').innerHTML=PEOPLE.map(p=>'<section><h2>'+esc(p.name)+'</h2><p class="why">'+esc(p.why)+'</p>'+Object.entries(p.links).map(([c,u])=>'<a class="f" href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(c)+'<span>Follow</span></a>').join('')+'</section>').join('');
 </script></body></html>
