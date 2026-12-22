@@ -16,7 +16,7 @@ footer{text-align:center;color:#D9E6FF;font-size:13px;margin-top:24px}
 </style></head><body><div class="w">
 <span class="k">Fill your feed</span>
 <h1>Make your scroll teach you.</h1>
-<p class="l">Seven people I learn AI from. Tap to follow.</p>
+<p class="l">Eight people I learn AI from. Tap to follow.</p>
 <div id="lists"></div>
 <footer>Tony Feghali · Venture Anyway</footer>
 </div>
@@ -79,7 +79,8 @@ const PEOPLE=[
   "links": {
    "LinkedIn": "https://www.linkedin.com/in/charlie-hills/"
   }
- }
+ },
+ {"name":"Riley Brown","why":"Building apps with AI","links":{"Instagram":"https://www.instagram.com/realrileybrown/"}}
 ];
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 document.getElementById('lists').innerHTML=PEOPLE.map(p=>'<section><h2>'+esc(p.name)+'</h2><p class="why">'+esc(p.why)+'</p>'+Object.entries(p.links).map(([c,u])=>'<a class="f" href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(c)+'<span>Follow</span></a>').join('')+'</section>').join('');
