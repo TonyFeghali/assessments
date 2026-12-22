@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fill your feed · Tony Feghali</title>
+<meta name="description" content="Accounts Tony Feghali learns AI from, on Instagram, LinkedIn and TikTok.">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 Inter,Arial,sans-serif;background:#0A66FF;color:#fff}
+.w{max-width:560px;margin:0 auto;padding:40px 20px 60px}
+.k{display:inline-block;background:#FFD21F;color:#0A2A5E;font-weight:700;font-size:13px;padding:6px 14px;border-radius:99px}
+h1{font-size:40px;line-height:1.05;margin:16px 0 8px}p.l{color:#D9E6FF;margin:0 0 28px}
+section{background:#fff;color:#0A2A5E;border-radius:18px;padding:18px 18px 8px;margin-bottom:16px}
+h2{margin:0 0 6px;font-size:20px;color:#0A66FF}
+a.f{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-top:1px solid #E6EDFB;color:#0A2A5E;text-decoration:none;font-weight:600}
+a.f span{background:#FFD21F;color:#0A2A5E;border-radius:99px;padding:5px 14px;font-size:14px}
+footer{text-align:center;color:#D9E6FF;font-size:13px;margin-top:24px}
+</style></head><body><div class="w">
+<span class="k">Fill your feed</span>
+<h1>Make your scroll teach you.</h1>
+<p class="l">The people I learn AI from. Tap to follow.</p>
+<div id="lists"></div>
+<footer>Tony Feghali · Venture Anyway</footer>
+</div>
+<script>
+// Edit this list only. url = profile link.
+const FEED={
+ "Instagram":[{"name":"Coming soon","url":"#"},{"name":"Coming soon","url":"#"},{"name":"Coming soon","url":"#"},{"name":"Coming soon","url":"#"},{"name":"Coming soon","url":"#"}],
+ "LinkedIn":[{"name":"Coming soon","url":"#"},{"name":"Coming soon","url":"#"},{"name":"Coming soon","url":"#"},{"name":"Coming soon","url":"#"},{"name":"Coming soon","url":"#"}],
+ "TikTok":[{"name":"Coming soon","url":"#"},{"name":"Coming soon","url":"#"},{"name":"Coming soon","url":"#"},{"name":"Coming soon","url":"#"},{"name":"Coming soon","url":"#"}]
+};
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+document.getElementById('lists').innerHTML=Object.entries(FEED).map(([p,l])=>'<section><h2>'+p+'</h2>'+l.map(x=>'<a class="f" href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.name)+'<span>Follow</span></a>').join('')+'</section>').join('');
+</script></body></html>
