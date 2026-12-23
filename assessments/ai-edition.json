@@ -43,9 +43,7 @@
     "x": "drive",
     "y": "fear",
     "cut": 19,
-    "quadrants": { "high_low": "Daredevil", "high_high": "Critic", "low_high": "Anchor", "low_low": "Believer" },
-    "highlight": "high_high",
-    "highlightLabel": "Venture anyway"
+    "quadrants": { "high_low": "Daredevil", "high_high": "Critic", "low_high": "Anchor", "low_low": "Believer" }
   },
   "labels": {
     "kicker": "Your stance today",
@@ -63,7 +61,7 @@
       "move": "Review one AI output line by line, then teach a colleague your best prompt."
     },
     "Critic": {
-      "head": "Today you lean Critic: you venture anyway.",
+      "head": "Today you lean Critic: you move while doubting.",
       "strength": "You care about quality and keep moving while afraid.",
       "watch": "Perfectionism; every weird output feels like your failure.",
       "move": "Ship one AI-assisted draft at 80% and ask for feedback."
