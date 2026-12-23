@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New year’s goodies · Tony Feghali</title>
+<meta name="description" content="Accounts Tony Feghali learns AI from, on Instagram, LinkedIn and TikTok.">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 Inter,Arial,sans-serif;background:#0A66FF;color:#fff}
+.w{max-width:560px;margin:0 auto;padding:40px 20px 60px}
+.k{display:inline-block;background:#FFD21F;color:#0A2A5E;font-weight:700;font-size:13px;padding:6px 14px;border-radius:99px}
+h1{font-size:40px;line-height:1.05;margin:16px 0 8px}p.l{color:#D9E6FF;margin:0 0 28px}
+section{background:#fff;color:#0A2A5E;border-radius:18px;padding:18px 18px 8px;margin-bottom:16px}
+h2{margin:0 0 6px;font-size:20px;color:#0A66FF}
+a.f{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-top:1px solid #E6EDFB;color:#0A2A5E;text-decoration:none;font-weight:600}
+a.f span{background:#FFD21F;color:#0A2A5E;border-radius:99px;padding:5px 14px;font-size:14px}
+p.why{margin:0 0 4px;color:#4A5F86;font-size:14px}
+footer{text-align:center;color:#D9E6FF;font-size:13px;margin-top:24px}
+</style></head><body><div class="w">
+<span class="k">New year’s goodies</span>
+<h1>Scroll smarter in 2027.</h1>
+<p class="l">Ten people I learn AI from. Tap to follow.</p>
+<div id="lists"></div>
+<footer>Tony Feghali · Venture Anyway</footer>
+</div>
+<script>
+// Edit this list only. One entry per person; links = channel: profile URL.
+const PEOPLE=[
+ {
+  "name": "Brooke Wright",
+  "why": "AI education, made simple",
+  "links": {
+   "Instagram": "https://www.instagram.com/wright_mode/"
+  }
+ },
+ {
+  "name": "Sabrina Ramonov",
+  "why": "AI for creators",
+  "links": {
+   "Instagram": "https://www.instagram.com/sabrina_ramonov/",
+   "LinkedIn": "https://www.linkedin.com/in/thinksabrina/",
+   "TikTok": "https://www.tiktok.com/@sabrina_ramonov"
+  }
+ },
+ {
+  "name": "Oli Woodman",
+  "why": "AI for small businesses",
+  "links": {
+   "Instagram": "https://www.instagram.com/buildwitholi/"
+  }
+ },
+ {
+  "name": "Pierre Sabbagh",
+  "why": "Putting AI to work in your business",
+  "links": {
+   "Instagram": "https://www.instagram.com/p.sabbagh/"
+  }
+ },
+ {
+  "name": "Allie K. Miller",
+  "why": "AI in business",
+  "links": {
+   "Instagram": "https://www.instagram.com/alliekmiller/",
+   "LinkedIn": "https://www.linkedin.com/in/alliekmiller/",
+   "TikTok": "https://www.tiktok.com/@alliekmiller"
+  }
+ },
+ {
+  "name": "Seb Intel",
+  "why": "The latest AI tools",
+  "links": {
+   "Instagram": "https://www.instagram.com/sebintel/"
+  }
+ },
+ {
+  "name": "Leif Abel",
+  "why": "Content and automated systems",
+  "links": {
+   "Instagram": "https://www.instagram.com/leifabel11/"
+  }
+ },
+ {
+  "name": "Daniel Vivier",
+  "why": "Using AI, for real, in business",
+  "links": {
+   "Instagram": "https://www.instagram.com/_danielvivier_/"
+  }
+ },
+ {
+  "name": "Opus Jake",
+  "why": "AI skills and agents",
+  "links": {
+   "Instagram": "https://www.instagram.com/opusjake/"
+  }
+ },
+ {
+  "name": "Caleb Kruse",
+  "why": "Ads, AI and automation",
+  "links": {
+   "Instagram": "https://www.instagram.com/mr.paidsocial/"
+  }
+ }
+];
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+document.getElementById('lists').innerHTML=PEOPLE.map(p=>'<section><h2>'+esc(p.name)+'</h2><p class="why">'+esc(p.why)+'</p>'+Object.entries(p.links).map(([c,u])=>'<a class="f" href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(c)+'<span>Follow</span></a>').join('')+'</section>').join('');
+</script></body></html>
